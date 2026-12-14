@@ -58,3 +58,26 @@
 {"ts": "2026-11-19T13:02", "date": "2026-11-19", "ok": true, "n": 12, "moedas": ["BRL"], "min_brl": 9220.0, "min_raw": ["BRL", 9220.0], "baseline": 9227.0}
 {"ts": "2026-11-20T13:02", "date": "2026-11-20", "ok": true, "n": 12, "moedas": ["BRL"], "min_brl": 9335.0, "min_raw": ["BRL", 9335.0], "baseline": 9227.0}
 {"ts": "2026-11-21T13:02", "date": "2026-11-21", "ok": true, "n": 12, "moedas": ["BRL"], "min_brl": 10017.0, "min_raw": ["BRL", 10017.0], "baseline": 9227.0}
+{"ts": "2026-11-22T13:02", "date": "2026-11-22", "ok": true, "n": 12, "moedas": ["BRL"], "min_brl": 10017.0, "min_raw": ["BRL", 10017.0], "baseline": 9228.0}
+{"ts": "2026-11-23T13:03", "date": "2026-11-23", "ok": false, "n": 0, "moedas": [], "min_brl": null, "min_raw": null, "baseline": 9263.5, "gf_error": true}
+{"ts": "2026-11-24T13:03", "date": "2026-11-24", "ok": false, "n": 0, "moedas": [], "min_brl": null, "min_raw": null, "baseline": 9263.5, "gf_error": true}
+{"ts": "2026-11-25T13:02", "date": "2026-11-25", "ok": true, "n": 12, "moedas": ["BRL"], "min_brl": 9969.0, "min_raw": ["BRL", 9969.0], "baseline": 9263.5}
+{"ts": "2026-11-26T13:02", "date": "2026-11-26", "ok": true, "n": 12, "moedas": ["BRL"], "min_brl": 10006.0, "min_raw": ["BRL", 10006.0], "baseline": 9311.5}
+{"ts": "2026-11-27T13:02", "date": "2026-11-27", "ok": true, "n": 12, "moedas": ["BRL"], "min_brl": 9779.0, "min_raw": ["BRL", 9779.0], "baseline": 9330.0}
+{"ts": "2026-11-28T13:02", "date": "2026-11-28", "ok": false, "n": 0, "moedas": [], "min_brl": null, "min_raw": null, "baseline": 9341.5, "gf_error": true}
+{"ts": "2026-11-29T13:03", "date": "2026-11-29", "ok": true, "n": 12, "moedas": ["BRL"], "min_brl": 9441.0, "min_raw": ["BRL", 9441.0], "baseline": 9341.5}
+{"ts": "2026-11-30T13:03", "date": "2026-11-30", "ok": true, "n": 12, "moedas": ["BRL"], "min_brl": 9441.0, "min_raw": ["BRL", 9441.0], "baseline": 9355.5}
+{"ts": "2026-12-01T13:02", "date": "2026-12-01", "ok": true, "n": 12, "moedas": ["BRL"], "min_brl": 9444.0, "min_raw": ["BRL", 9444.0], "baseline": 9363.0}
+{"ts": "2026-12-02T13:02", "date": "2026-12-02", "ok": true, "n": 12, "moedas": ["BRL"], "min_brl": 9475.0, "min_raw": ["BRL", 9475.0], "baseline": 9363.0}
+{"ts": "2026-12-03T13:02", "date": "2026-12-03", "ok": true, "n": 12, "moedas": ["BRL"], "min_brl": 9513.0, "min_raw": ["BRL", 9513.0], "baseline": 9374.5}
+{"ts": "2026-12-04T13:01", "date": "2026-12-04", "ok": true, "n": 12, "moedas": ["BRL"], "min_brl": 9538.0, "min_raw": ["BRL", 9538.0], "baseline": 9413.5}
+{"ts": "2026-12-05T13:01", "date": "2026-12-05", "ok": true, "n": 12, "moedas": ["BRL"], "min_brl": 9682.0, "min_raw": ["BRL", 9682.0], "baseline": 9441.0}
+{"ts": "2026-12-06T13:02", "date": "2026-12-06", "ok": true, "n": 12, "moedas": ["BRL"], "min_brl": 9682.0, "min_raw": ["BRL", 9682.0], "baseline": 9442.5}
+{"ts": "2026-12-08T13:02", "date": "2026-12-08", "ok": true, "n": 12, "moedas": ["BRL"], "min_brl": 9648.0, "min_raw": ["BRL", 9648.0], "baseline": 9454.5}
+{"ts": "2026-12-09T13:02", "date": "2026-12-09", "ok": true, "n": 12, "moedas": ["BRL"], "min_brl": 9816.0, "min_raw": ["BRL", 9816.0], "baseline": 9470.0}
+{"ts": "2026-12-10T13:02", "date": "2026-12-10", "ok": true, "n": 12, "moedas": ["BRL"], "min_brl": 9675.0, "min_raw": ["BRL", 9675.0], "baseline": 9488.0}
+{"ts": "2026-12-11T13:01", "date": "2026-12-11", "ok": false, "n": 0, "moedas": [], "min_brl": null, "min_raw": null, "baseline": 9507.0}
+{"ts": "2026-12-12T13:01", "date": "2026-12-12", "ok": false, "n": 0, "moedas": [], "min_brl": null, "min_raw": null, "baseline": 9507.0}
+{"ts": "2026-12-13T13:01", "date": "2026-12-13", "ok": false, "n": 0, "moedas": [], "min_brl": null, "min_raw": null, "baseline": 9507.0}
+{"ts": "2026-12-14T13:01", "date": "2026-12-14", "ok": false, "n": 0, "moedas": [], "min_brl": null, "min_raw": null, "baseline": 9507.0}
+{"ts": "2026-12-14T15:21", "date": "2026-12-14", "ok": false, "n": 0, "moedas": [], "min_brl": null, "min_raw": null, "baseline": 9507.0}

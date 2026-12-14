@@ -443,6 +443,10 @@ def process_watch(w, today, force):
         return "SKIP: %s ja coletado hoje" % slug, None
     # gate GF: google recusa data a 324 dias na pratica; gate = GF_WINDOW_DAYS
     if w["tipo"] == "voo":
+        # off manual (ex: IP flaggado pelo google): pula sem fetch
+        if w.get("off"):
+            health_tick(slug, False, dormant=True)
+            return ("OFF: %s desligado manualmente" % slug), None
         di = datetime.date.fromisoformat(w["data_ida"])
         dias = (di - today).days
         if dias > GF_WINDOW_DAYS:

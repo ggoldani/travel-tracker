@@ -1,0 +1,4 @@
+TITLE=🐴 https://www.google.com/sgsync?url=https%3A%2F%2Fwww.google.com%2Ftravel%2Fflights%3Fq%3DFlights%2Bfrom%2BGRU%2Bto%2BTYO%2Bon%2B2027-07-14%2Bthrough%2B2027-07-28%26hl%3Dpt-BR%26gl%3DBR%26curr%3DBRL&sig=1797076913_AeR99znQZpesoA_0TY0w7c37fRu6d5mJI32PevDxT3N3oZpwIg&sg_fe=flights&ei=sTcda4e7J6rW2fcP57bY6A8
+HEAD=|  | About this page |  | Our systems have detected unusual traffic from your computer network. This page checks to see if it's really you sending the requests, and not a robot. Why did this happen? |  |  |  | IP address: 2a02:c207:2338:2588::1 | Time: 2026-12-12T12:01:57Z | URL: https://www.google.com/sgsync?url=https%3A%2F%2Fwww.google.com%2Ftravel%2Fflights%3Fq%3DFlights%2Bfrom%2BGRU%2Bto%2BTYO%2Bon%2B2027-07-14%
+PRICES=[]
+GF_ERROR=False

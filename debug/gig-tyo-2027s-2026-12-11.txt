@@ -1,0 +1,4 @@
+TITLE=?
+HEAD=?
+PRICES=[]
+GF_ERROR=False
