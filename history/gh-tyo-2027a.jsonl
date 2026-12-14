@@ -93,3 +93,4 @@
 {"ts": "2026-12-13T13:02", "date": "2026-12-13", "ok": true, "n": 12, "moedas": ["EUR"], "min_brl": 459.92, "min_raw": ["EUR", 23.0], "baseline": 347.38, "dates_flow_ok": false}
 {"ts": "2026-12-14T13:03", "date": "2026-12-14", "ok": true, "n": 12, "moedas": ["EUR"], "min_brl": 465.01, "min_raw": ["EUR", 23.0], "baseline": 347.38, "dates_flow_ok": false}
 {"ts": "2026-12-14T15:22", "date": "2026-12-14", "ok": true, "n": 11, "moedas": ["EUR"], "min_brl": 421.61, "min_raw": ["EUR", 23.0], "baseline": 347.38, "dates_flow_ok": false}
+{"ts": "2026-12-14T15:23", "date": "2026-12-14", "ok": true, "n": 11, "moedas": ["EUR"], "min_brl": 403.01, "min_raw": ["EUR", 23.0], "baseline": 347.38, "dates_flow_ok": false}

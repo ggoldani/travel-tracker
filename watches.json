@@ -1,57 +1,61 @@
 {
-  "meta": {
-    "criado_em": "2026-09-14",
-    "moeda_base": "BRL",
-    "regra_alerta": "val < mediana30 * 0.85 (>=14 obs) OU val <= watch.target; cooldown 3d",
-    "janela_gf_dias": 315,
-    "pax": "2 adultos + 1 crianca (assumida 2-11 anos; total estimado = 2.75x tarifa adulto)"
+ "meta": {
+  "criado_em": "2026-09-14",
+  "moeda_base": "BRL",
+  "regra_alerta": "val < mediana30 * 0.85 (>=14 obs) OU val <= watch.target; cooldown 3d",
+  "janela_gf_dias": 315,
+  "pax": "2 adultos + 1 crianca (assumida 2-11 anos; total estimado = 2.75x tarifa adulto)"
+ },
+ "watches": [
+  {
+   "slug": "gig-tyo-2027j",
+   "tipo": "voo",
+   "origem": "GIG",
+   "destino": "TYO",
+   "data_ida": "2027-07-14",
+   "data_volta": "2027-07-28",
+   "fonte": "google-flights",
+   "off": true
   },
-  "watches": [
-    {
-      "slug": "gig-tyo-2027j",
-      "tipo": "voo",
-      "origem": "GIG",
-      "destino": "TYO",
-      "data_ida": "2027-07-14",
-      "data_volta": "2027-07-28",
-      "fonte": "google-flights"
-    },
-    {
-      "slug": "gig-tyo-2027a",
-      "tipo": "voo",
-      "origem": "GIG",
-      "destino": "TYO",
-      "data_ida": "2027-08-04",
-      "data_volta": "2027-08-18",
-      "fonte": "google-flights"
-    },
-    {
-      "slug": "gig-tyo-2027s",
-      "tipo": "voo",
-      "origem": "GIG",
-      "destino": "TYO",
-      "data_ida": "2027-09-08",
-      "data_volta": "2027-09-22",
-      "fonte": "google-flights"
-    },
-    {
-      "slug": "gru-tyo-2027j",
-      "tipo": "voo",
-      "origem": "GRU",
-      "destino": "TYO",
-      "data_ida": "2027-07-14",
-      "data_volta": "2027-07-28",
-      "fonte": "google-flights",
-      "nota": "cross-check: SP costuma ficar 20-30% mais barato p/ internacional"
-    },
-    {
-      "slug": "gh-tyo-2027a",
-      "tipo": "hotel",
-      "destino": "Tokyo",
-      "data_checkin": "2027-08-01",
-      "data_checkout": "2027-08-08",
-      "fonte": "google-hotels",
-      "nota": "semana de referencia dentro da janela; ajustar quando datas fecharem"
-    }
-  ]
+  {
+   "slug": "gig-tyo-2027a",
+   "tipo": "voo",
+   "origem": "GIG",
+   "destino": "TYO",
+   "data_ida": "2027-08-04",
+   "data_volta": "2027-08-18",
+   "fonte": "google-flights",
+   "off": true
+  },
+  {
+   "slug": "gig-tyo-2027s",
+   "tipo": "voo",
+   "origem": "GIG",
+   "destino": "TYO",
+   "data_ida": "2027-09-08",
+   "data_volta": "2027-09-22",
+   "fonte": "google-flights",
+   "off": true
+  },
+  {
+   "slug": "gru-tyo-2027j",
+   "tipo": "voo",
+   "origem": "GRU",
+   "destino": "TYO",
+   "data_ida": "2027-07-14",
+   "data_volta": "2027-07-28",
+   "fonte": "google-flights",
+   "nota": "cross-check: SP costuma ficar 20-30% mais barato p/ internacional",
+   "off": true
+  },
+  {
+   "slug": "gh-tyo-2027a",
+   "tipo": "hotel",
+   "destino": "Tokyo",
+   "data_checkin": "2027-08-01",
+   "data_checkout": "2027-08-08",
+   "fonte": "google-hotels",
+   "nota": "semana de referencia dentro da janela; ajustar quando datas fecharem"
+  }
+ ]
 }
